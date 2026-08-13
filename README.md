@@ -69,11 +69,16 @@ The project uses the MNIST handwritten digit dataset.
 
 ## 📈 Model Performance
 
-The CNN achieves approximately 98–99% test accuracy.
+## 📈 Model Performance
 
-The exact accuracy may vary depending on training conditions.
+The CNN achieved **99.01% test accuracy** on the MNIST test dataset.
 
----
+| Metric | Result |
+|---|---:|
+| Test Accuracy | **99.01%** |
+| Dataset | MNIST |
+| Test Images | 10,000 |
+| Classes | 10 (0–9) |
 
 ## 🚀 Flask API
 
