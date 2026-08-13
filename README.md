@@ -77,13 +77,13 @@ The exact accuracy may vary depending on training conditions.
 
 ## 🚀 Flask API
 
-The trai
-
-## 👨‍💻 Author
-
-Prince Gautamned model is served through a Flask REST API.
+The trained model is served through a Flask REST API.
 
 ### Home Endpoint
 
 ```text
 GET /
+
+## 👨‍💻 Author
+
+Prince Gautam
